@@ -18,6 +18,15 @@ Building the world's best calculators, free and open source.
 [![Desktop release](https://img.shields.io/github/v/release/tonyzedginidze/librecalculator?style=flat-square&labelColor=1c1712&color=7a3e22&label=desktop)](https://github.com/tonyzedginidze/librecalculator/releases/latest)
 [![Built with Bun](https://img.shields.io/badge/built_with-Bun-6a4c93?style=flat-square&labelColor=1c1712)](https://bun.sh)
 
+<p>
+  <a href="https://trustopensourcealternative.com/tool/librecalculator">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://trustopensourcealternative.com/badge/librecalculator-dark.svg">
+      <img src="https://trustopensourcealternative.com/badge/librecalculator.svg" alt="Libre Calculator - Trust Audited 5/6 True FOSS MIT" width="292" height="66">
+    </picture>
+  </a>
+</p>
+
 </div>
 
 <br>
